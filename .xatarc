@@ -1,0 +1,6 @@
+{
+  "databaseURL": "https://Derartu-Ferenjo-s-workspace-hidfo2.eu-central-1.xata.sh/db/jsm_snapcast",
+  "codegen": {
+    "output": "src/xata.ts"
+  }
+}
